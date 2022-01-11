@@ -1,18 +1,57 @@
 # Containers
 Containers are a fundamental building block of Bootstrap that contain, pad, and align your content within a given device or viewport.
-Type
+## Type
 There are three type of containers
-•	Default; which sets a max-width at each responsive breakpoint
-•	Fluid; which is width: 100% at all breakpoints
-•	small, medium, large, xlarge, xxlarge; which is width: 100% until the specified breakpoint
-Default
+* Default; which sets a max-width at each responsive breakpoint
+* Fluid; which is width: 100% at all breakpoints
+* small, medium, large, xlarge, xxlarge; which is width: 100% until the specified breakpoint
+### Default
 responsive, fixed-width container, meaning its max-width changes at each breakpoint.
+``` html
+<container>
+    <!-- Content here -->
+</container>
 
-Fluid
+<!-- or -->
+
+<container type="default">
+    <!-- Content here -->
+</container>
+```
+Replaces
+``` html
+<div class="container">
+    <!-- Content here -->
+</div>
+```
+
+### Fluid
 full width container, spanning the entire width of the viewport.
+``` html
+<container type="fluid">
+    <!-- Content here -->
+</container>
+```
+Replaces:
+``` html
+<div class="container-fluid">
+    <!-- Content here -->
+</div>
+```
 
-Responsive
+### Responsive
 Responsive containers allow you to specify a class that is 100% wide until the specified breakpoint is reached, after which we apply max-widths for each of the higher breakpoints. For example, .container-sm is 100% wide to start until the sm breakpoint is reached, where it will scale up with md, lg, xl, and xxl.
+
+|        |Extra small <576px|Small ≥576px|Medium ≥768px|Large ≥992px|X-Large ≥1200px|XX-Large ≥1400px|
+|--------|------------------|------------|-------------|------------|---------------|----------------|
+|default |100%              |540px       |720px        |960px       |1140px         |1320px          |
+|small   |100%              |540px       |720px        |960px       |1140px         |1320px          |
+|meduim  |100%              |100%        |720px        |960px       |1140px         |1320px          |
+|large   |100%              |100%        |100%         |960px       |1140px         |1320px          |
+|x-large |100%              |100%        |100%         |100%        |1140px         |1320px          |
+|xx-large|100%              |100%        |100%         |100%        |100%           |1320px          |
+|fluid   |100%              |100%        |100%         |100%        |100%           |100%            |
+
 
 # Grid
 Use our powerful mobile-first flexbox grid to build layouts of all shapes and sizes thanks to a twelve column system, six default responsive tiers, Sass variables and mixins, and dozens of predefined classes.
