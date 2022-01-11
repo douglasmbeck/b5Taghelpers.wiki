@@ -1,4 +1,4 @@
-Containers
+# Containers
 Containers are a fundamental building block of Bootstrap that contain, pad, and align your content within a given device or viewport.
 Type
 There are three type of containers
@@ -14,7 +14,7 @@ full width container, spanning the entire width of the viewport.
 Responsive
 Responsive containers allow you to specify a class that is 100% wide until the specified breakpoint is reached, after which we apply max-widths for each of the higher breakpoints. For example, .container-sm is 100% wide to start until the sm breakpoint is reached, where it will scale up with md, lg, xl, and xxl.
 
-Grid
+# Grid
 Use our powerful mobile-first flexbox grid to build layouts of all shapes and sizes thanks to a twelve column system, six default responsive tiers, Sass variables and mixins, and dozens of predefined classes.
 
 Row
