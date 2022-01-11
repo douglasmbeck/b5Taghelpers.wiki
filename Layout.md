@@ -18,7 +18,7 @@ responsive, fixed-width container, meaning its max-width changes at each breakpo
     <!-- Content here -->
 </container>
 ```
-Replaces
+**Replaces:**
 ``` html
 <div class="container">
     <!-- Content here -->
@@ -32,7 +32,7 @@ full width container, spanning the entire width of the viewport.
     <!-- Content here -->
 </container>
 ```
-Replaces:
+**Replaces:**
 ``` html
 <div class="container-fluid">
     <!-- Content here -->
@@ -52,23 +52,79 @@ Responsive containers allow you to specify a class that is 100% wide until the s
 |xx-large|100%              |100%        |100%         |100%        |100%           |1320px          |
 |fluid   |100%              |100%        |100%         |100%        |100%           |100%            |
 
+``` html
+<container type="small">
+    <!-- Content here -->
+</container>
+```
+**Replaces:**
+``` html
+<div class="container-sm">
+    <!-- Content here -->
+</div>
+```
 
-# Grid
+# Row
 Use our powerful mobile-first flexbox grid to build layouts of all shapes and sizes thanks to a twelve column system, six default responsive tiers, Sass variables and mixins, and dozens of predefined classes.
 
-Row
+## Width
 Use the responsive width attribute to quickly set the number of columns that best render your content and layout. 
+``` html
+<row width="2">
+    <!-- Content here -->
+</row>
 
-Gutters
+<!—or use a responsive breakpoint -->
+
+<row small-width="2">
+    <!-- Content here -->
+</row>
+```
+**Replaces:**
+``` html
+<div class="row row-cols-2">
+    <!-- Content here -->
+</div>
+
+<!—or use a responsive breakpoint -->
+
+<div class="row row-cols-sm-2">
+    <!-- Content here -->
+</div>
+```
+
+## Gutters
 used to control the horizontal and vertical gutter widths. The gutters between columns in our predefined grid can be removed with “0” value.
-
-For horizontal & vertical gutters, the following is equitant to the code above…
-
-Align
+``` html
+<row horizontal-gutters="2" vertical-gutters="2">
+    <!-- Content here -->
+</row>
+```
+**Replaces:**
+``` html
+<div class="row gx-2 gy-2">
+    <!-- Content here -->
+</div>
+```
+Short-hand for horizontal & vertical gutters, the following is equitant to the code above…
+``` html
+<row gutters="2">
+    <!-- Content here -->
+</row>
+```
+Replaces:
+``` html
+<div class="row g-2">
+    <!-- Content here -->
+</div>
+```
+## Align
 The content of the row can be aligned to three positions…
-•	start
-•	center
-•	end
+* start
+* center
+* end
+
+
 
 Justify
 You can also justify the content to the following 6 positions…
