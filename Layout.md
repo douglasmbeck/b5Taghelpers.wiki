@@ -135,8 +135,48 @@ You can also justify the content to the following 6 positions…
 •	between
 •	evenly
 
+<row justify="center">
+    <!-- Content here -->
+</row>
+
+Replaces:
+<div class="row justify-content-center">
+    <!-- Content here -->
+</div>
+
+
 Column Cell
 Equal-width columns, fits as many columns as possible into row, placing the overflow on a new row. The width of the row is dependent on the size of its inner content.
+<row>
+    <col>
+        <!-- Content here -->
+    </col>
+    <col>
+        <!-- Content here -->
+    </col>
+    <col>
+        <!-- Content here -->
+    </col>
+    <col>
+        <!-- Content here -->
+    </col>
+</row>
+
+Replaces:
+<div class="row">
+<div class="col">
+        <!-- Content here -->
+</div>
+<div class="col">
+        <!-- Content here -->
+</div>
+<div class="col">
+        <!-- Content here -->
+</div>
+<div class="col">
+        <!-- Content here -->
+</div>
+</div>
 
 Bootstrap’s grid system can adapt across all six default breakpoints, and any breakpoints you customize. The six default grid tiers are as follow:
 •	Extra small (xs)
@@ -145,3 +185,45 @@ Bootstrap’s grid system can adapt across all six default breakpoints, and any 
 •	Large (lg)
 •	Extra large (xl)
 •	Extra extra large (xxl)
+	xs
+<576px	sm
+≥576px	md
+≥768px	lg
+≥992px	xl
+≥1200px	xxl
+≥1400px
+Container max-width	None (auto)	540px	720px	960px	1140px	1320px
+Class prefix	-	Small	Medium	Large	Xlarge	Xxlarge
+# of columns	12
+Gutter width	1.5rem (.75rem on left and right)
+
+<row>
+    <col x-small="2">
+        <!-- Content here -->
+    </col>
+    <col x-small="2">
+        <!-- Content here -->
+    </col>
+    <col x-small="2">
+        <!-- Content here -->
+    </col>
+    <col x-small="2">
+        <!-- Content here -->
+    </col>
+</row>
+
+Replaces:
+<div class="row">
+<div class="col-sm-2">
+        <!-- Content here -->
+</div>
+<div class="col-sm-2">
+        <!-- Content here -->
+</div>
+<div class="col-sm-2">
+        <!-- Content here -->
+</div>
+<div class="col-sm-2">
+        <!-- Content here -->
+</div>
+</div>
