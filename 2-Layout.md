@@ -140,9 +140,12 @@ The content of the row can be aligned to three positions…
 * center
 * end
 
+``` html
+
+```
 
 
-Justify
+## Justify
 You can also justify the content to the following 6 positions…
 •	start
 •	center
@@ -167,7 +170,7 @@ You can also justify the content to the following 6 positions…
 </div>
 ```
 
-Column Cell
+# Column Cell
 Equal-width columns, fits as many columns as possible into row, placing the overflow on a new row. The width of the row is dependent on the size of its inner content.
 ``` html
 <container>
