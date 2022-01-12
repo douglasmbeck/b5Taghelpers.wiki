@@ -70,52 +70,68 @@ Use our powerful mobile-first flexbox grid to build layouts of all shapes and si
 ## Width
 Use the responsive width attribute to quickly set the number of columns that best render your content and layout. 
 ``` html
+<container>
 <row width="2">
     <!-- Content here -->
 </row>
+</container>
 
 <!—or use a responsive breakpoint -->
 
+<container>
 <row small-width="2">
     <!-- Content here -->
 </row>
+</container>
 ```
 **Replaces:**
 ``` html
+<div class="container">
 <div class="row row-cols-2">
     <!-- Content here -->
+</div>
 </div>
 
 <!—or use a responsive breakpoint -->
 
+<div class="container">
 <div class="row row-cols-sm-2">
     <!-- Content here -->
+</div>
 </div>
 ```
 
 ## Gutters
 used to control the horizontal and vertical gutter widths. The gutters between columns in our predefined grid can be removed with “0” value.
 ``` html
+<container>
 <row horizontal-gutters="2" vertical-gutters="2">
     <!-- Content here -->
 </row>
+</container>
 ```
 **Replaces:**
 ``` html
+<div class="container">
 <div class="row gx-2 gy-2">
     <!-- Content here -->
+</div>
 </div>
 ```
 Short-hand for horizontal & vertical gutters, the following is equitant to the code above…
 ``` html
+<container>
 <row gutters="2">
     <!-- Content here -->
 </row>
+</container>
 ```
-Replaces:
+**Replaces:**
 ``` html
+<div class="container">
 <div class="row g-2">
     <!-- Content here -->
+</div>
 </div>
 ```
 ## Align
@@ -135,18 +151,26 @@ You can also justify the content to the following 6 positions…
 •	between
 •	evenly
 
+``` html
+<container>
 <row justify="center">
     <!-- Content here -->
 </row>
-
-Replaces:
+</container>
+```
+**Replaces:**
+``` html
+<div class="container">
 <div class="row justify-content-center">
     <!-- Content here -->
 </div>
-
+</div>
+```
 
 Column Cell
 Equal-width columns, fits as many columns as possible into row, placing the overflow on a new row. The width of the row is dependent on the size of its inner content.
+``` html
+<container>
 <row>
     <col>
         <!-- Content here -->
@@ -161,8 +185,11 @@ Equal-width columns, fits as many columns as possible into row, placing the over
         <!-- Content here -->
     </col>
 </row>
-
-Replaces:
+</container>
+```
+**Replaces:**
+``` html
+<div class="container">
 <div class="row">
 <div class="col">
         <!-- Content here -->
@@ -177,6 +204,8 @@ Replaces:
         <!-- Content here -->
 </div>
 </div>
+</div>
+```
 
 Bootstrap’s grid system can adapt across all six default breakpoints, and any breakpoints you customize. The six default grid tiers are as follow:
 •	Extra small (xs)
@@ -197,6 +226,8 @@ Class prefix	-	Small	Medium	Large	Xlarge	Xxlarge
 # of columns	12
 Gutter width	1.5rem (.75rem on left and right)
 
+``` html
+<container>
 <row>
     <col x-small="2">
         <!-- Content here -->
@@ -211,8 +242,11 @@ Gutter width	1.5rem (.75rem on left and right)
         <!-- Content here -->
     </col>
 </row>
-
-Replaces:
+</container>
+```
+**Replaces:**
+``` html
+<div class="container">
 <div class="row">
 <div class="col-sm-2">
         <!-- Content here -->
@@ -227,3 +261,5 @@ Replaces:
         <!-- Content here -->
 </div>
 </div>
+</div>
+```
