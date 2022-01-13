@@ -1,11 +1,11 @@
-# Containers
+# &lt;container&gt;
 Containers are a fundamental building block of Bootstrap that contain, pad, and align your content within a given device or viewport.
-## Type
+## [type=""]
 There are three type of containers
 * Default; which sets a max-width at each responsive breakpoint
 * Fluid; which is width: 100% at all breakpoints
 * small, medium, large, xlarge, xxlarge; which is width: 100% until the specified breakpoint
-### Default
+### [type="default"]
 responsive, fixed-width container, meaning its max-width changes at each breakpoint.
 ``` html
 <container>
@@ -25,7 +25,7 @@ responsive, fixed-width container, meaning its max-width changes at each breakpo
 </div>
 ```
 
-### Fluid
+### [type="fluid"]
 full width container, spanning the entire width of the viewport.
 ``` html
 <container type="fluid">
@@ -39,7 +39,9 @@ full width container, spanning the entire width of the viewport.
 </div>
 ```
 
-### Responsive
+### [type="{x-small, small, medium, large, x-large, xx-large}"]
+
+
 Responsive containers allow you to specify a class that is 100% wide until the specified breakpoint is reached, after which we apply max-widths for each of the higher breakpoints. For example, .container-sm is 100% wide to start until the sm breakpoint is reached, where it will scale up with md, lg, xl, and xxl.
 
 |        |Extra small <576px|Small ≥576px|Medium ≥768px|Large ≥992px|X-Large ≥1200px|XX-Large ≥1400px|
@@ -64,7 +66,7 @@ Responsive containers allow you to specify a class that is 100% wide until the s
 </div>
 ```
 
-# Row
+# &lt;row&gt;
 Use our powerful mobile-first flexbox grid to build layouts of all shapes and sizes thanks to a twelve column system, six default responsive tiers, Sass variables and mixins, and dozens of predefined classes.
 
 ## Width
@@ -170,7 +172,7 @@ You can also justify the content to the following 6 positions…
 </div>
 ```
 
-# Column Cell
+# &lt;col&gt;
 Equal-width columns, fits as many columns as possible into row, placing the overflow on a new row. The width of the row is dependent on the size of its inner content.
 ``` html
 <container>
