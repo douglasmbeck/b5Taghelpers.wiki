@@ -143,7 +143,7 @@ Responsive containers allow you to specify a class that is 100% wide until the s
 # &lt;row&gt;
 Use our powerful mobile-first flexbox grid to build layouts of all shapes and sizes thanks to a twelve column system, six default responsive tiers, Sass variables and mixins, and dozens of predefined classes.
 
-## Width
+## [width="{1-6}"]
 Use the responsive width attribute to quickly set the number of columns that best render your content and layout. 
 ``` html
 <container>
@@ -210,14 +210,26 @@ Short-hand for horizontal & vertical gutters, the following is equitant to the c
 </div>
 </div>
 ```
-## Align
+## [align=""]
 The content of the row can be aligned to three positions…
 * start
 * center
 * end
 
 ``` html
-
+<container>
+<row align="start">
+    <!-- Content here -->
+</row>
+</container>
+```
+**Replaces:**
+``` html
+<div class="container">
+  <div class="row align-items-start">
+    <!-- Content here -->
+  </div>
+</div>
 ```
 
 
