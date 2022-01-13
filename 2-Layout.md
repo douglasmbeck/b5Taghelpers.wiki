@@ -315,16 +315,16 @@ Bootstrap’s grid system can adapt across all six default breakpoints, and any 
 ``` html
 <container>
 <row>
-    <col x-small="2">
+    <col small="2">
         <!-- Content here -->
     </col>
-    <col x-small="2">
+    <col small="2">
         <!-- Content here -->
     </col>
-    <col x-small="2">
+    <col small="2">
         <!-- Content here -->
     </col>
-    <col x-small="2">
+    <col small="2">
         <!-- Content here -->
     </col>
 </row>
