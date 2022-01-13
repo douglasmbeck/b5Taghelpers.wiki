@@ -39,19 +39,12 @@ full width container, spanning the entire width of the viewport.
 </div>
 ```
 
-### [type="{x-small, small, medium, large, x-large, xx-large}"]
-
-
-Responsive containers allow you to specify a class that is 100% wide until the specified breakpoint is reached, after which we apply max-widths for each of the higher breakpoints. For example, .container-sm is 100% wide to start until the sm breakpoint is reached, where it will scale up with md, lg, xl, and xxl.
-
+### [type="small"]
+Responsive containers allow you to specify a class that is 100% wide until the specified breakpoint is reached, after which we apply max-widths for each of the higher breakpoints. For example, `<container type="small">` is 100% wide to start until the sm breakpoint is reached, where it will scale up with md, lg, xl, and xxl.
 |        |Extra small <576px|Small ≥576px|Medium ≥768px|Large ≥992px|X-Large ≥1200px|XX-Large ≥1400px|
 |--------|------------------|------------|-------------|------------|---------------|----------------|
 |default |100%              |540px       |720px        |960px       |1140px         |1320px          |
 |small   |100%              |540px       |720px        |960px       |1140px         |1320px          |
-|meduim  |100%              |100%        |720px        |960px       |1140px         |1320px          |
-|large   |100%              |100%        |100%         |960px       |1140px         |1320px          |
-|x-large |100%              |100%        |100%         |100%        |1140px         |1320px          |
-|xx-large|100%              |100%        |100%         |100%        |100%           |1320px          |
 |fluid   |100%              |100%        |100%         |100%        |100%           |100%            |
 
 ``` html
@@ -62,6 +55,87 @@ Responsive containers allow you to specify a class that is 100% wide until the s
 **Replaces:**
 ``` html
 <div class="container-sm">
+    <!-- Content here -->
+</div>
+```
+
+### [type="medium"]
+Responsive containers allow you to specify a class that is 100% wide until the specified breakpoint is reached, after which we apply max-widths for each of the higher breakpoints. For example, `<container type="medium">` is 100% wide to start until the medium breakpoint is reached, where it will scale up with lg, xl, and xxl.
+|        |Extra small <576px|Small ≥576px|Medium ≥768px|Large ≥992px|X-Large ≥1200px|XX-Large ≥1400px|
+|--------|------------------|------------|-------------|------------|---------------|----------------|
+|default |100%              |540px       |720px        |960px       |1140px         |1320px          |
+|medium  |100%              |100%        |720px        |960px       |1140px         |1320px          |
+|fluid   |100%              |100%        |100%         |100%        |100%           |100%            |
+
+``` html
+<container type="medium">
+    <!-- Content here -->
+</container>
+```
+**Replaces:**
+``` html
+<div class="container-md">
+    <!-- Content here -->
+</div>
+```
+
+### [type="large"]
+Responsive containers allow you to specify a class that is 100% wide until the specified breakpoint is reached, after which we apply max-widths for each of the higher breakpoints. For example, `<container type="large">` is 100% wide to start until the large breakpoint is reached, where it will scale up with xl, and xxl.
+|        |Extra small <576px|Small ≥576px|Medium ≥768px|Large ≥992px|X-Large ≥1200px|XX-Large ≥1400px|
+|--------|------------------|------------|-------------|------------|---------------|----------------|
+|default |100%              |540px       |720px        |960px       |1140px         |1320px          |
+|large   |100%              |100%        |100%         |960px       |1140px         |1320px          |
+|fluid   |100%              |100%        |100%         |100%        |100%           |100%            |
+
+``` html
+<container type="small">
+    <!-- Content here -->
+</container>
+```
+**Replaces:**
+``` html
+<div class="container-sm">
+    <!-- Content here -->
+</div>
+```
+
+### [type="x-large"]
+Responsive containers allow you to specify a class that is 100% wide until the specified breakpoint is reached, after which we apply max-widths for each of the higher breakpoints. For example, `<container type="x-large">` is 100% wide to start until the large breakpoint is reached, where it will scale up with xxl.
+|        |Extra small <576px|Small ≥576px|Medium ≥768px|Large ≥992px|X-Large ≥1200px|XX-Large ≥1400px|
+|--------|------------------|------------|-------------|------------|---------------|----------------|
+|default |100%              |540px       |720px        |960px       |1140px         |1320px          |
+|x-large |100%              |100%        |100%         |100%        |1140px         |1320px          |
+|fluid   |100%              |100%        |100%         |100%        |100%           |100%            |
+
+``` html
+<container type="x-large">
+    <!-- Content here -->
+</container>
+```
+**Replaces:**
+``` html
+<div class="container-xl">
+    <!-- Content here -->
+</div>
+```
+
+### [type="xx-large"]
+Responsive containers allow you to specify a class that is 100% wide until the specified breakpoint is reached, after which we apply max-widths for each of the higher breakpoints. For example, `<container type="xx-large">` is 100% wide till xxl breakpoint then 1320px.
+
+|        |Extra small <576px|Small ≥576px|Medium ≥768px|Large ≥992px|X-Large ≥1200px|XX-Large ≥1400px|
+|--------|------------------|------------|-------------|------------|---------------|----------------|
+|default |100%              |540px       |720px        |960px       |1140px         |1320px          |
+|xx-large|100%              |100%        |100%         |100%        |100%           |1320px          |
+|fluid   |100%              |100%        |100%         |100%        |100%           |100%            |
+
+``` html
+<container type="xx-large">
+    <!-- Content here -->
+</container>
+```
+**Replaces:**
+``` html
+<div class="container-xxl">
     <!-- Content here -->
 </div>
 ```
