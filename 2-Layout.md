@@ -211,23 +211,18 @@ Equal-width columns, fits as many columns as possible into row, placing the over
 ```
 
 Bootstrap’s grid system can adapt across all six default breakpoints, and any breakpoints you customize. The six default grid tiers are as follow:
-•	Extra small (xs)
-•	Small (sm)
-•	Medium (md)
-•	Large (lg)
-•	Extra large (xl)
-•	Extra extra large (xxl)
-	xs
-<576px	sm
-≥576px	md
-≥768px	lg
-≥992px	xl
-≥1200px	xxl
-≥1400px
-Container max-width	None (auto)	540px	720px	960px	1140px	1320px
-Class prefix	-	Small	Medium	Large	Xlarge	Xxlarge
-# of columns	12
-Gutter width	1.5rem (.75rem on left and right)
+* Extra small (xs)
+* Small (sm)
+* Medium (md)
+* Large (lg)
+* Extra large (xl)
+* Extra extra large (xxl)
+
+|------------------- |xs <576px  |sm ≥576px|md ≥768px|lg ≥992px|xl ≥1200px|xxl ≥1400px|
+|--------------------|-----------|---------|---------|---------|----------|-----------|
+|Container max-width |None (auto)|540px    |720px    |960px    |1140px    |1320px     |
+|attribute           |x-small    |Small    |Medium   |Large    |Xlarge    |Xxlarge    |
+
 
 ``` html
 <container>
