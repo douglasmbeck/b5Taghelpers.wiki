@@ -1,4 +1,7 @@
-Typography
+# &lt;heading&gt;&lt;subheading&gt;
+
+
+
 List
 Type=”inline| unstyled”
 <ul class="list-inline|list-unstyled">
